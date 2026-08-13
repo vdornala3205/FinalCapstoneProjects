@@ -1,0 +1,9 @@
+# Graded baseline dependencies — everything MOCK_LLM=1 (default) needs.
+# No LLM SDK / API key required to install or run this file's contents.
+fastapi>=0.110
+uvicorn[standard]>=0.30
+pydantic>=2.7
+langgraph>=0.2
+chromadb>=0.5
+sentence-transformers>=3.0
+python-dotenv>=1.0

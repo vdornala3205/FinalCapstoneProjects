@@ -1,0 +1,3 @@
+# Only needed if you attempt the OPTIONAL, UNGRADED MOCK_LLM=0 extension.
+# Install with: pip install -r requirements-optional.txt
+groq>=0.9
